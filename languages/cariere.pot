@@ -1,0 +1,183 @@
+# Copyright (C) 2026 Mihai Calin Simion
+# This file is distributed under the GPLv2 or later.
+msgid ""
+msgstr ""
+"Project-Id-Version: SMCstylus Cariere 1.6.1\n"
+"Report-Msgid-Bugs-To: https://wordpress.org/support/plugin/cariere\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language-Team: LANGUAGE <LL@li.org>\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"POT-Creation-Date: 2026-11-20T13:59:12+00:00\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"X-Generator: WP-CLI 2.12.0\n"
+"X-Domain: cariere\n"
+
+#. Plugin Name of the plugin
+#: smcstylus-cariere.php
+msgid "SMCstylus Cariere"
+msgstr ""
+
+#. Plugin URI of the plugin
+#: smcstylus-cariere.php
+msgid "https://github.com/smcstylus/wp-plugin-cariere"
+msgstr ""
+
+#. Description of the plugin
+#: smcstylus-cariere.php
+msgid "A WordPress custom post type for career listings, with expiry dates, a manual active/inactive status, a filterable archive shortcode and a scrollable gallery of related listings."
+msgstr ""
+
+#. Author of the plugin
+#: smcstylus-cariere.php
+msgid "Mihai Calin Simion"
+msgstr ""
+
+#. Author URI of the plugin
+#: smcstylus-cariere.php
+msgid "https://smcstylus.com"
+msgstr ""
+
+#: smcstylus-cariere.php:60
+#: smcstylus-cariere.php:67
+msgid "Careers"
+msgstr ""
+
+#: smcstylus-cariere.php:61
+msgid "Career"
+msgstr ""
+
+#: smcstylus-cariere.php:62
+msgid "Add Job Listing"
+msgstr ""
+
+#: smcstylus-cariere.php:63
+msgid "Edit Job Listing"
+msgstr ""
+
+#: smcstylus-cariere.php:64
+msgid "New Listing"
+msgstr ""
+
+#: smcstylus-cariere.php:65
+msgid "All Listings"
+msgstr ""
+
+#: smcstylus-cariere.php:66
+msgid "Careers Archive"
+msgstr ""
+
+#: smcstylus-cariere.php:74
+msgctxt "archive slug"
+msgid "cariere"
+msgstr ""
+
+#: smcstylus-cariere.php:76
+msgctxt "CPT slug"
+msgid "cariere"
+msgstr ""
+
+#: smcstylus-cariere.php:113
+#: smcstylus-cariere.php:667
+#: smcstylus-cariere.php:684
+msgid "Title"
+msgstr ""
+
+#: smcstylus-cariere.php:114
+msgid "Short description"
+msgstr ""
+
+#: smcstylus-cariere.php:115
+#: smcstylus-cariere.php:687
+msgid "Status"
+msgstr ""
+
+#: smcstylus-cariere.php:116
+#: smcstylus-cariere.php:173
+msgid "Duplicate"
+msgstr ""
+
+#: smcstylus-cariere.php:148
+#: smcstylus-cariere.php:349
+#: smcstylus-cariere.php:803
+msgid "Active"
+msgstr ""
+
+#: smcstylus-cariere.php:148
+#: smcstylus-cariere.php:350
+#: smcstylus-cariere.php:803
+msgid "Inactive"
+msgstr ""
+
+#: smcstylus-cariere.php:156
+msgid "Activate"
+msgstr ""
+
+#: smcstylus-cariere.php:156
+msgid "Deactivate"
+msgstr ""
+
+#: smcstylus-cariere.php:198
+msgid "Invalid request (nonce)."
+msgstr ""
+
+#: smcstylus-cariere.php:203
+msgid "You do not have the required permission."
+msgstr ""
+
+#: smcstylus-cariere.php:229
+msgid "Insufficient permissions."
+msgstr ""
+
+#: smcstylus-cariere.php:233
+msgid "Invalid post."
+msgstr ""
+
+#: smcstylus-cariere.php:276
+msgid "Listing Details"
+msgstr ""
+
+#: smcstylus-cariere.php:322
+msgid "Short Description"
+msgstr ""
+
+#: smcstylus-cariere.php:329
+msgid "Recruitment start"
+msgstr ""
+
+#: smcstylus-cariere.php:337
+msgid "Expiry date"
+msgstr ""
+
+#: smcstylus-cariere.php:345
+msgid "Manual status"
+msgstr ""
+
+#: smcstylus-cariere.php:514
+msgid "Listing active"
+msgstr ""
+
+#: smcstylus-cariere.php:515
+msgid "Listing deactivated"
+msgstr ""
+
+#: smcstylus-cariere.php:682
+msgid "Date"
+msgstr ""
+
+#: smcstylus-cariere.php:712
+msgid "Filter"
+msgstr ""
+
+#: smcstylus-cariere.php:815
+msgid "No listings found."
+msgstr ""
+
+#: smcstylus-cariere.php:953
+msgid "Related Listings"
+msgstr ""
+
+#: smcstylus-cariere.php:967
+msgid "Posted on:"
+msgstr ""
