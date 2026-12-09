@@ -122,4 +122,4 @@ Deactivating the plugin removes the hourly cron event. Deleting it leaves the li
 
 GPL-2.0-or-later. See [LICENSE](LICENSE).
 
-© Mihai Calin Simion · [simion.mihai.calin@gmail.com](mailto:simion.mihai.calin@gmail.com) · [smcstylus.com](https://smcstylus.com) · [github.com/smcstylus](https://github.com/smcstylus)
+© Mihai-Călin SIMION · smcstylus@gmail.com · [www.smcstylus.com](https://www.smcstylus.com) · [github.com/smcstylus](https://github.com/smcstylus)

@@ -1,13 +1,13 @@
 # SMCstylus Cariere – Romanian (ro_RO) translation.
-# Copyright (c) 2026 Mihai Calin Simion
+# Copyright (c) 2026 Mihai-Călin SIMION
 # This file is distributed under the GPL-2.0-or-later licence.
 msgid ""
 msgstr ""
-"Project-Id-Version: SMCstylus Cariere 1.6.1\n"
+"Project-Id-Version: SMCstylus Cariere 1.6.2\n"
 "Report-Msgid-Bugs-To: https://wordpress.org/support/plugin/cariere\n"
 "POT-Creation-Date: 2026-11-20T13:59:12+00:00\n"
 "PO-Revision-Date: 2026-11-18 09:00+0200\n"
-"Last-Translator: Mihai Calin Simion <simion.mihai.calin@gmail.com>\n"
+"Last-Translator: Mihai-Călin SIMION <smcstylus@gmail.com>\n"
 "Language-Team: SMCstylus\n"
 "Language: ro_RO\n"
 "MIME-Version: 1.0\n"
@@ -36,13 +36,13 @@ msgstr "Un tip de articol personalizat WordPress pentru anunțurile de angajare,
 
 #. Author of the plugin
 #: smcstylus-cariere.php
-msgid "Mihai Calin Simion"
-msgstr "Mihai Calin Simion"
+msgid "Mihai-Călin SIMION"
+msgstr "Mihai-Călin SIMION"
 
 #. Author URI of the plugin
 #: smcstylus-cariere.php
-msgid "https://smcstylus.com"
-msgstr "https://smcstylus.com"
+msgid "https://www.smcstylus.com"
+msgstr "https://www.smcstylus.com"
 
 #: smcstylus-cariere.php:60 smcstylus-cariere.php:67
 msgid "Careers"

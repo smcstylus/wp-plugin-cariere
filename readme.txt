@@ -4,7 +4,7 @@ Tags: careers, jobs, job listings, custom post type, shortcode
 Requires at least: 6.0
 Tested up to: 7.1
 Requires PHP: 7.4
-Stable tag: 1.6.1
+Stable tag: 1.6.2
 License: GPLv2 or later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
 
@@ -29,6 +29,9 @@ The shortcodes use Bootstrap card classes. The archive filters can use two taxon
 3. If the `/cariere/` archive returns a 404, open Settings > Permalinks and press Save Changes once.
 
 == Changelog ==
+
+= 1.6.2 =
+* Changed: author identity and contact details (name Mihai-Călin SIMION, smcstylus@gmail.com, www.smcstylus.com); single author. No change in behaviour.
 
 = 1.6.1 =
 * Licence changed from MIT to GPLv2 or later, the licence of WordPress. No change in behaviour.

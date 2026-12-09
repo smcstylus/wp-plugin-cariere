@@ -3,12 +3,12 @@
  * Plugin Name:       SMCstylus Cariere
  * Plugin URI:        https://github.com/smcstylus/wp-plugin-cariere
  * Description:       A WordPress custom post type for career listings, with expiry dates, a manual active/inactive status, a filterable archive shortcode and a scrollable gallery of related listings.
- * Version:           1.6.1
+ * Version:           1.6.2
  * Requires at least: 6.0
  * Tested up to:      7.1
  * Requires PHP:      7.4
- * Author:            Mihai Calin Simion
- * Author URI:        https://smcstylus.com
+ * Author:            Mihai-Călin SIMION
+ * Author URI:        https://www.smcstylus.com
  * License:           GPLv2 or later
  * License URI:       https://www.gnu.org/licenses/gpl-2.0.html
  * Text Domain:       cariere
@@ -16,8 +16,8 @@
  *
  * SMCstylus Cariere – the Careers custom post type, its admin screens and shortcodes.
  *
- * @author    Mihai Calin Simion <simion.mihai.calin@gmail.com> | https://smcstylus.com
- * @copyright Copyright (c) 2026 Mihai Calin Simion
+ * @author    Mihai-Călin SIMION <smcstylus@gmail.com> | https://www.smcstylus.com
+ * @copyright Copyright (c) 2026 Mihai-Călin SIMION
  * @license   GPL-2.0-or-later, see the LICENSE file
  * @link      https://github.com/smcstylus/wp-plugin-cariere
  * @package   SMCstylusCariere
@@ -844,7 +844,7 @@ add_shortcode( 'cariere_archive', 'cariere_archive_shortcode' );
  * @return void
  */
 function cariere_enqueue_gallery_assets() {
-	wp_register_style( 'cariere-gallery', false, array(), '1.6.1' );
+	wp_register_style( 'cariere-gallery', false, array(), '1.6.2' );
 	wp_enqueue_style( 'cariere-gallery' );
 	wp_add_inline_style(
 		'cariere-gallery',
@@ -858,7 +858,7 @@ function cariere_enqueue_gallery_assets() {
 .related-cariere .slider-nav button.active { background:#666; }
 CSS
 	);
-	wp_register_script( 'cariere-gallery', false, array(), '1.6.1', true );
+	wp_register_script( 'cariere-gallery', false, array(), '1.6.2', true );
 	wp_enqueue_script( 'cariere-gallery' );
 	wp_add_inline_script(
 		'cariere-gallery',
@@ -1046,7 +1046,7 @@ add_action(
 	'wp_enqueue_scripts',
 	function () {
 		if ( is_post_type_archive( 'cariere' ) ) {
-			wp_register_style( 'cariere-archive', false, array(), '1.6.1' );
+			wp_register_style( 'cariere-archive', false, array(), '1.6.2' );
 			wp_enqueue_style( 'cariere-archive' );
 			wp_add_inline_style(
 				'cariere-archive',
